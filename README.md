@@ -29,7 +29,13 @@ PDF나 워드 파일을 끌어다 놓고 제목과 표지를 정하면 한 권�
 
 ## 설치
 
-아직 공증된 배포판이 없어 직접 빌드합니다. macOS 15 이상, Swift 6.2 이상의 Command Line Tools가 필요합니다. Xcode는 없어도 됩니다.
+[최신 릴리스](https://github.com/geonhee15/Pageflow/releases/latest)에서 DMG를 받아 Pageflow를 응용 프로그램 폴더로 끌어다 놓으세요. macOS 15 이상, Apple 실리콘과 인텔 맥에서 돕니다.
+
+Apple 공증을 받지 않은 앱이라 처음 열 때 macOS가 막습니다. 경고를 닫은 뒤 **시스템 설정 → 개인정보 보호 및 보안**으로 가서 아래쪽의 **그래도 열기**를 누르면 됩니다. 한 번만 하면 됩니다.
+
+### 직접 빌드하기
+
+Swift 6.2 이상의 Command Line Tools가 필요합니다. Xcode는 없어도 됩니다.
 
 ```bash
 git clone https://github.com/geonhee15/Pageflow.git
@@ -38,7 +44,7 @@ scripts/build-app.sh
 open build/Pageflow.app
 ```
 
-마음에 들면 `build/Pageflow.app`을 응용 프로그램 폴더로 옮기세요. 테스트는 `scripts/test.sh`로 돌립니다.
+마음에 들면 `build/Pageflow.app`을 응용 프로그램 폴더로 옮기세요. 테스트는 `scripts/test.sh`로 돌리고, 배포용 DMG는 `scripts/release.sh`로 만듭니다.
 
 ## 뜻은 어디서 오나
 
@@ -82,4 +88,4 @@ Sources/IconForge      앱 아이콘을 그리는 작은 프로그램
 
 ---
 
-**English** Pageflow is a native macOS reader that turns your PDF, EPUB, Word, Markdown and text files into books on a shelf, each with its own computed marbled-paper cover. Select a word to see its definition, examples and pronunciation from the macOS dictionaries, or an on-device AI explanation of what it means in that sentence. Built by Geonhee with Claude Opus 5.6. Build it with `scripts/build-app.sh` (macOS 15+, Command Line Tools with Swift 6.2+).
+**English** Pageflow is a native macOS reader that turns your PDF, EPUB, Word, Markdown and text files into books on a shelf, each with its own computed marbled-paper cover. Select a word to see its definition, examples and pronunciation from the macOS dictionaries, or an on-device AI explanation of what it means in that sentence. Built by Geonhee with Claude Opus 5.6. Download the DMG from [Releases](https://github.com/geonhee15/Pageflow/releases/latest) (macOS 15+, universal; not notarized, so allow it once under System Settings → Privacy & Security), or build it with `scripts/build-app.sh`.
